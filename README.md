@@ -13,6 +13,7 @@ Procedure
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
 Circuit Diagram
 
+<img width="899" height="1599" alt="537f1754-c362-4349-9d5f-cabd1c0f9a79" src="https://github.com/user-attachments/assets/6634e94e-ae06-48a0-a3fa-153233b61f22" />
 
 
 
